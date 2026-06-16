@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   viewBox="0 0 120 120"
+   width="120"
+   height="120">
+
+  <title>Ollin Logo</title>
+
+  <g transform="translate(60,60)">
+    
+    <!-- Cruz central -->
+    <rect x="-7" y="-52" width="14" height="104"
+          rx="4" fill="#1a56db"/>
+
+    <rect x="-52" y="-7" width="104" height="14"
+          rx="4" fill="#1a56db"/>
+
+    <!-- Curvas -->
+    <path d="M10,-10 Q38,-10 38,-38 Q38,-52 28,-52 Q18,-52 18,-42 Q18,-28 10,-22 Z"
+          fill="#1a56db" opacity="0.22"/>
+
+    <path d="M10,-10 Q36,-10 36,-36"
+          fill="none" stroke="#1a56db"
+          stroke-width="4" stroke-linecap="round"/>
+
+    <path d="M10,10 Q38,10 38,38 Q38,52 28,52 Q18,52 18,42 Q18,28 10,22 Z"
+          fill="#1a56db" opacity="0.22"/>
+
+    <path d="M10,10 Q36,10 36,36"
+          fill="none" stroke="#1a56db"
+          stroke-width="4" stroke-linecap="round"/>
+
+    <path d="M-10,10 Q-38,10 -38,38 Q-38,52 -28,52 Q-18,52 -18,42 Q-18,28 -10,22 Z"
+          fill="#1a56db" opacity="0.22"/>
+
+    <path d="M-10,10 Q-36,10 -36,36"
+          fill="none" stroke="#1a56db"
+          stroke-width="4" stroke-linecap="round"/>
+
+    <path d="M-10,-10 Q-38,-10 -38,-38 Q-38,-52 -28,-52 Q-18,-52 -18,-42 Q-18,-28 -10,-22 Z"
+          fill="#1a56db" opacity="0.22"/>
+
+    <path d="M-10,-10 Q-36,-10 -36,-36"
+          fill="none" stroke="#1a56db"
+          stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Centro -->
+    <circle cx="0" cy="0" r="14" fill="#ffffff"/>
+    <circle cx="0" cy="0" r="9" fill="#1a56db"/>
+    <circle cx="0" cy="0" r="4" fill="#ffffff"/>
+
+  </g>
+</svg>
