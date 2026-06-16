@@ -8,9 +8,10 @@
 
 *Named after the Nahuatl word for dynamic change and transformation*
 
-[![PyPI version](https://img.shields.io/pypi/v/ollin?color=1a56db&logo=python&logoColor=white)](https://pypi.org/project/ollin/)
+[![PyPI version](https://img.shields.io/pypi/v/ollin-py?color=1a56db&logo=python&logoColor=white)](https://pypi.org/project/ollin-py/)
 [![Python](https://img.shields.io/badge/python-3.8+-blue?logo=python&logoColor=white)](https://www.python.org)
-[![Tests](https://img.shields.io/badge/tests-38%20passed-success)](tests/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Tests](https://img.shields.io/badge/tests-87%20passed-success)](tests/)
 [![Organization](https://img.shields.io/badge/org-yoltia-purple)](https://github.com/yoltia)
 
 </div>
@@ -37,7 +38,7 @@
 ## Installation
 
 ```bash
-pip install ollin
+pip install ollin-py
 ```
 
 For development:
@@ -106,8 +107,6 @@ ollin/
 │   ├── differentiation.py-- Forward, Backward, Central differences
 │   └── equations.py      -- Bisection, Newton-Raphson, Secant
 │
-├── visualization/        -- Plotting utilities (separated from physics)
-├── apps/                 -- Interactive tkinter/plotly applications
 ├── examples/             -- Minimal working examples
 └── lab/                  -- Jupyter notebooks for exploration
 ```
@@ -182,7 +181,7 @@ t, u = Solver(RungeKutta4()).solve(MySystem(p1, p2), u0, t0, tf, h)
 pytest tests/ -v
 ```
 
-Expected: **38 passed**.
+Expected: **87 passed** (38 general + 49 tight-binding).
 
 ---
 
@@ -213,4 +212,4 @@ developed at Universidad Autónoma de Coahuila, México.
 
 ## License
 
- License. See [LICENSE](LICENSE) for details.
+ MIT License. See [LICENSE](LICENSE) for details.

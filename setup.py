@@ -1,7 +1,7 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="ollin",
+    name="ollin-py",
     version="1.0.0",
     author="Luis E. Sánchez-González",
     author_email="luis.sanchez25@uabc.edu.mx",
