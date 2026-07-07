@@ -9,6 +9,7 @@
 *Named after the Nahuatl word for dynamic change and transformation*
 
 [![PyPI version](https://img.shields.io/pypi/v/ollin-py?color=1a56db&logo=python&logoColor=white)](https://pypi.org/project/ollin-py/)
+[![arXiv](https://img.shields.io/badge/arXiv-2607.03457-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2607.03457)
 [![Python](https://img.shields.io/badge/python-3.8+-blue?logo=python&logoColor=white)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-87%20passed-success)](tests/)
@@ -22,16 +23,13 @@
 
 > *There exists a structural correspondence between physical systems and objects in the OOP paradigm, and making this correspondence explicit provides a useful pedagogical framework for teaching computational physics.*
 
-| Physical concept | OOP concept | Level |
-|---|---|---|
-| Physical system | class | General |
-| System instance | object | General |
-| Physical parameter | attribute | General |
-| Physical law | method | General |
-| Universality of laws | polymorphism | General |
-| ODE dynamics `du/dt = f(u,t)` | `ODESystem` + `__call__` | ODE |
-| Time evolution | `Solver` | ODE |
-| Numerical algorithm | `Integrator` | ODE |
+| Physical concept | OOP concept |
+|---|---|
+| System type      | Class |
+| Physical system  | Object |
+| Physical parameter | Attribute |
+| Physical state | Instance variable |
+| Governing law | Method |
 
 ---
 
@@ -187,12 +185,18 @@ Expected: **87 passed** (38 general + 49 tight-binding).
 
 ## Citation
 
+If you use Ollin in your work, please cite:
+ 
 ```bibtex
-@misc{ollin2026,
-  author       = {S\'anchez-Gonz\'alez, Luis E.},
-  title        = {{Ollin}: An object-oriented framework for computational physics},
-  howpublished = {\url{https://github.com/yoltia/ollin}},
-  year         = {2026}
+@misc{sanchez2026ollin,
+  author        = {S\'anchez-Gonz\'alez, Luis E.},
+  title         = {Physical Systems as Objects: A Structural Correspondence
+                   for Computational Physics Education},
+  year          = {2026},
+  eprint        = {2607.03457},
+  archivePrefix = {arXiv},
+  primaryClass  = {physics.ed-ph},
+  url           = {https://arxiv.org/abs/2607.03457}
 }
 ```
 
